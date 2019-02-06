@@ -42,8 +42,8 @@ Establish Functions.
 |2.As mentioned from client about weight.                                |    Bot should weigh less than 3kgs.           |
 |3.As mentioned about size.                                              |   Bot should have a approx size of 30*20 cms. |
 |4.As mentioned about cost.                                              |    Bot should cost less than 4000 rupees.     |
-|5.The bot should be good in design and user friendly.                   |    Bot should have a good design and it should 
-                                                                         |       to use and interactive.                 |
+|5.The bot should be good in design and user friendly.                   |    Bot should have a good design and it should| 
+                                                                         |       easy to use and interactive.            |
 |6.The bot should detect the obstacle                                    |                 Ir Sensor                     |
 |7.For the movement of the bot it should understand the gestures         |        Accelerometer and Gyroscope Sensor     |
 |8.The bot should sense the gestures within the desired range i.e 1mts to|
