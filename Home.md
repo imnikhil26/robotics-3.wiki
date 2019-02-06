@@ -38,15 +38,18 @@ Establish Functions.
 
 |Observation and lit survey                                              |                Requirements                   |
 |------------------------------------------------------------------------|:---------------------------------------------:|
-|# From clients requirements
-|1.The bot should detect the obstacle                                    |                 IR SENSOR                     |
-|2.For the movement of the bot it should understand the gestures         |        ACCELEROMETER  AND GYROSCOPE SENSOR    |
-|3.For picking up and dropping the desired product,the weight of the     |
-|  deisred product should be less than 1kg.                              |                WEIGHT SENSOR                  |
-|4.The bot should sense the gesturs within the desired range ie 1mts to  |
+|1.From clients requirements.                                            |     The bot should pick and place the object. | 
+|2.As mentioned from client about weight.                                |    Bot should weigh less than 3kgs.           |
+|3.As mentioned about size.                                              |   Bot should have a approx size of 30*20 cms. |
+|4.As mentioned about cost.                                              |    Bot should cost less than 4000 rupees.     |
+|5.The bot should be good in design and user friendly.                   |    Bot should have a good design and it should 
+                                                                         |       to use and interactive.                 |
+|6.The bot should detect the obstacle                                    |                 Ir Sensor                     |
+|7.For the movement of the bot it should understand the gestures         |        Accelerometer and Gyroscope Sensor     |
+|8.The bot should sense the gestures within the desired range i.e 1mts to|
 |  2mts.                                                                 |                IR SENSOR                      |
-|5.Since the bot has to pick and place the product it has to be supplied |
-|  with power supply.                                                    |             Electric supply                   |
+|9.Since the bot has to pick and place the product it has to be supplied |
+|  with constant power supply.                                           |             Electric supply                   |
 
 IDENTIFY CLIENTS OBJECTIVE
 
@@ -106,11 +109,11 @@ _**DESIGN A MACHINE WHICH WORKS ON BATTERY ,WHICH PICKS AND DROPS A GIVEN PRODUC
 
 **ESTABLISH FUNCTIONS.**
 
-THE BOT USES GESTURE AS A MODE OF OPERATION.
+THE BOT USES GESTURE AS A MODE OF COMMUNICATION.
 
 THE BOT RECEIVES THE SIGNALS AND ACTS ACCORDINGLY.
 
-THE BOT USES ITS CHASSIS TO PICK AND PLACE THE OBJECT.
+THE BOT USES ITS ARM JOINT TO PICK AND PLACE THE OBJECT.
 
 DETECTS AND CHANGES IT COURSE WHEN OBSTACLE IS TOO BIG.
 
@@ -120,5 +123,5 @@ MOVES IN ROUGH TERRAIN AND IN ROUGH PLACES.
 
 **PROBLEM DEFINITION VERSION 1.3**
 
-_**DESIGN A MACHINE WHICH WORKS ON BATTERY ,WHICH PICKS AND DROPS A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY,COST OF MANUFACTURE SHOULD BE LESS THAN RS 4000,SIZE SHOULD BE 30 * 20 CMS AND IT SHOULD SENSE/DETECT OBSTACLES AND WEIGHS LESS THAN 3KG,DETECTS AND CHANGES ITS COURSE WHEN OBSTACLE IS TOO BIG.BEEPS WHEN TASK IS COMPLETED,AND MOVES IN THE GIVEN AREA OF CONSIDERATION.**_
+_**DESIGN A MACHINE WHICH WORKS ON BATTERY ,WHICH PICKS AND DROPS A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY,COST OF MANUFACTURE SHOULD BE LESS THAN RS 4000,SIZE SHOULD BE 30 * 20 CMS  THE BOT USES GESTURES AS A MODE OF COMMUNICATION,IT RECIEVES SIGNAL AND WORKS ACCORDINGLY CHASIS IS DESGINED TO PICK AND PLACE AN OBJECT,IT DETECTS THE OBJECT AND CHANGES ITS DIRECTION.NOTIFYS WHEN TASK IS COMPLETED AND IT WORKS IN ROUGH TERRAIN AND PLACE.  **_
 
