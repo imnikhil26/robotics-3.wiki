@@ -38,6 +38,7 @@ Establish Functions.
 
 |Observation and lit survey                                              |                Requirements                   |
 |------------------------------------------------------------------------|:---------------------------------------------:|
+|# From clients requirements
 |1.The bot should detect the obstacle                                    |                 IR SENSOR                     |
 |2.For the movement of the bot it should understand the gestures         |        ACCELEROMETER  AND GYROSCOPE SENSOR    |
 |3.For picking up and dropping the desired product,the weight of the     |
