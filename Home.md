@@ -6,21 +6,21 @@ Questions Clients objective.
 ## Questions and Answers
 Questions|Answers|Category
 -|-|-
-1.What is the use of this bot?|It should pick and place the given object) |Objective
+1.What is the use of this bot?|It should pick and place the given object |Objective
 2.What is its total expense?|Cost of the robot should be around Rs.3000/-|Constraints
 3.Who are the users of the bot?|The users are skilled labours. |Objective
 4.What features are expected?|It should be pick and drop the given object.|Objective
 5.What can be the sources of supply of electricity?|Electric supply must be both AC and DC. |Objective
 6.What should be the size of the bot?|Dimensions of the robot should be 30cmX20cmX30cm .|Constraints
 7.What should be the range between the user and robot?|Range should be around 1 meter. |Constraints
-8.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Constraints
-9.what should be the weight of the bot?|Bot should weigh around 3 kg. |Constraints
+8.What must be the materials used to build the robot?|No particular material as such but the bot should be strong and rugged. |Objective
+9.What should be the weight of the bot?|Bot should weigh around 3 kg. |Constraints
 10.How should the robot interact with the user?|It should work by sensing the gestures given by the user |Function
 11.Should the bot be stationary or mobile?|The bot should be free to move around. |Function
-12.What other functions should bot perform?|1) The bot should notify the completion of assigned work. | Function                           
-13.How should the bot notify its functions?|It should indicate.|Function
+12.What other functions should bot perform?| The bot should notify the completion of assigned work. | Function                           
+13.How should the bot notify its functions?|It should indicate on completion.|Function
 
-Establish Functions.
+List of Functions.
 
 
 1.It should pick up and drop the desired product in particular place.
@@ -47,26 +47,7 @@ Establish Functions.
 |7.For the movement of the bot it should understand the gestures         |        Accelerometer and Gyroscope Sensor     |
 |8.Since the bot has to pick and place the product it has to be supplied with constant power supply |  Electric supply                   |
                                                     
-
-**IDENTIFY CLIENTS OBJECTIVE**
-
-**PREPARING LIST OF DESIGN OBJECTIVES**
- **OBJECTIVES** 
-
-The bot should be rugged.
-
-The bot should be affordable.
-
-The bot should be user friendly.
-
-The bot should be compatible with battery.
-
-The bot should be portable/mobile.
-
-The bot should be good in appearance.
-
 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.**
-
 
 |OBJECTIVE      |    RUGGED     |  APPEARANCE|   INTERACTIVE     |  USER FRIENDLY        |
 |---------------|:-------------:|:-----------:|:----------------:|:---------------------:|                
@@ -86,9 +67,28 @@ RANK
 
 4.APPEARANCE
 
+
+**IDENTIFY CLIENTS OBJECTIVE**
+
+**PREPARING LIST OF DESIGN OBJECTIVES**
+ **OBJECTIVES** 
+
+The bot should be rugged.
+
+The bot should be affordable.
+
+The bot should be user friendly.
+
+The bot should be compatible with battery.
+
+The bot should be portable/mobile.
+
+The bot should be good in appearance.
+
+
 PROBLEM DEFINITION VERSION 1.1
 
-_**DESIGN A MACHINE WHICH WORKS ON BATTERY ,WHICH PICKS AND DROPS A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY.**_
+_**DESIGN A ATTRACTIVE MACHINE WHICH PICKS AND DROP A GIVEN PRODUCT,WHICH IS PORTABLE AND USER FRIENDLY.IT SHOULD BE RUGGED ,IT SHOULD BE AFFORDABLE  AND WORKS ON BATTERY.THE  .**_
 
 IDENTIFY THE CONSTRAINTS
 
@@ -102,7 +102,7 @@ IDENTIFY THE CONSTRAINTS
 
 **PROBLEM DEFINITION VERSION 1.2.**
 
-_**DESIGN A MACHINE WHICH WORKS ON BATTERY ,WHICH PICKS AND DROPS A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY,COST OF MANUFACTURE SHOULD BE LESS THAN RS 4000,SIZE SHOULD BE 30 * 20 CMS AND IT SHOULD SENSE/DETECT OBSTACLES AND WEIGHS LESS THAN 3KG.**_
+_**DESIGN A  ATTRACTIVE MACHINE WHICH PICKS AND DROPS A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY.IT SHOULD BE RUGGED,IT SHOULD BE AFFORDABLE AND IT SHOULD WORK ON BATTERY.COST OF MANUFACTURE SHOULD BE LESS THAN RS 4000,SIZE SHOULD BE 30 * 20 CMS AND IT SHOULD SENSE/DETECT OBSTACLES AND WEIGHS LESS THAN 3KG.**_
 
 **ESTABLISH FUNCTIONS.**
 
@@ -116,9 +116,9 @@ DETECTS AND CHANGES IT COURSE WHEN OBSTACLE IS TOO BIG.
 
 NOTIFY WHEN TASK IS COMPLETED.
 
-MOVES IN ROUGH TERRAIN AND IN ROUGH PLACES.
+MOVES IN HARD TERRAIN AND IN ROUGH PLACES.
 
 **PROBLEM DEFINITION VERSION 1.3**
 
-**_**DESIGN A MACHINE WHICH WORKS ON BATTERY ,WHICH PICKS AND DROPS A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY,COST OF MANUFACTURE SHOULD BE LESS THAN RS 4000,SIZE SHOULD BE 30 * 20 CMS  THE BOT USES GESTURES AS A MODE OF COMMUNICATION,IT RECIEVES SIGNAL AND WORKS ACCORDINGLY CHASIS IS DESGINED TO PICK AND PLACE AN OBJECT,IT DETECTS THE OBJECT AND CHANGES ITS DIRECTION.NOTIFYS WHEN TASK IS COMPLETED AND IT WORKS IN ROUGH TERRAIN AND PLACE.  **_**
+**_**DESIGN A MACHINE WHICH PICK AND DROP A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY.IT SHOULD BE RUGGED,IT SHOULD BE AFFORDABLE AND IT SHOULD WORK O BATTERY ,COST OF MANUFACTURE SHOULD BE LESS THAN RS 4000,SIZE SHOULD BE 30 * 20 CMS  THE BOT USES GESTURES AS A MODE OF COMMUNICATION,IT RECIEVES SIGNAL AND WORKS ACCORDINGLY CHASIS IS DESGINED TO PICK AND PLACE AN OBJECT,IT DETECTS THE OBJECT AND CHANGES ITS DIRECTION.NOTIFYS WHEN TASK IS COMPLETED AND IT WORKS IN HARD TERRAIN AND ROUGH PLACE.  **_**
 
